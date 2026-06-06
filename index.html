@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cashflow Harian</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+            },
+            boxShadow: {
+              soft: "0 18px 45px -28px rgba(15, 23, 42, 0.35)",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="assets/css/custom.css" />
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased">
+    <div class="min-h-screen lg:flex">
+      <div id="sidebar"></div>
+      <div class="min-w-0 flex-1 lg:pl-72">
+        <div id="topbar"></div>
+        <main id="app-content" class="px-4 pb-28 pt-4 sm:px-6 lg:px-8 lg:pb-10"></main>
+      </div>
+      <div id="mobile-nav"></div>
+    </div>
+    <div id="modal-root"></div>
+    <div id="toast-root" class="fixed right-4 top-4 z-[60] space-y-3"></div>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/menu.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

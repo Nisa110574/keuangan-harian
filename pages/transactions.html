@@ -1,0 +1,23 @@
+<section class="space-y-6">
+  <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+    <div>
+      <h1 class="text-2xl font-bold tracking-tight text-slate-900 md:text-3xl">Transaksi</h1>
+      <p class="mt-2 text-sm leading-6 text-slate-600">Kelola pemasukan dan pengeluaran harian.</p>
+    </div>
+    <button type="button" class="rounded-xl bg-emerald-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-emerald-700" onclick="navigateTo('transaction-form')">Tambah Transaksi</button>
+  </div>
+  <div class="grid gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm md:grid-cols-[1fr_220px]">
+    <label class="text-sm font-semibold text-slate-700">Cari transaksi
+      <input type="search" class="mt-2 w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-emerald-500 focus:outline-none focus:ring-4 focus:ring-emerald-50" placeholder="Kategori, catatan, metode" oninput="setTransactionSearch(this.value)" />
+    </label>
+    <label class="text-sm font-semibold text-slate-700">Filter tipe
+      <select class="mt-2 w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-slate-900 focus:border-emerald-500 focus:outline-none focus:ring-4 focus:ring-emerald-50" onchange="setTransactionFilter(this.value)">
+        <option value="all">Semua</option>
+        <option value="income">Pemasukan</option>
+        <option value="expense">Pengeluaran</option>
+      </select>
+    </label>
+  </div>
+  <div id="transactions-table" class="hidden md:block"></div>
+  <div id="transactions-mobile" class="space-y-4 md:hidden"></div>
+</section>

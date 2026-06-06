@@ -1,0 +1,22 @@
+<section class="mx-auto max-w-3xl space-y-6">
+  <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+    <div>
+      <h1 class="text-2xl font-bold tracking-tight text-slate-900 md:text-3xl">Pengaturan</h1>
+      <p class="mt-2 text-sm leading-6 text-slate-600">Kelola profil bisnis dan preferensi tampilan.</p>
+    </div>
+    <button type="button" class="rounded-xl border border-sky-200 bg-sky-50 px-4 py-2.5 text-sm font-semibold text-sky-700 hover:bg-sky-100" onclick="enableSettingsEdit()">Edit Pengaturan</button>
+  </div>
+  <form id="settings-form" class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+    <div class="grid gap-4 md:grid-cols-2">
+      <label class="text-sm font-semibold text-slate-700 md:col-span-2">Nama bisnis<input name="businessName" class="mt-2 w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-emerald-500 focus:outline-none focus:ring-4 focus:ring-emerald-50" /></label>
+      <label class="text-sm font-semibold text-slate-700">Mata uang<select name="currency" class="mt-2 w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-slate-900 focus:border-emerald-500 focus:outline-none focus:ring-4 focus:ring-emerald-50"><option value="IDR">IDR</option><option value="USD">USD</option></select></label>
+      <label class="text-sm font-semibold text-slate-700">Format tanggal<select name="dateFormat" class="mt-2 w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-slate-900 focus:border-emerald-500 focus:outline-none focus:ring-4 focus:ring-emerald-50"><option value="dd MMM yyyy">06 Jun 2026</option><option value="yyyy-MM-dd">2026-06-06</option></select></label>
+      <label class="text-sm font-semibold text-slate-700">Target saldo bulanan<input name="monthlyTarget" type="number" min="0" class="mt-2 w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-emerald-500 focus:outline-none focus:ring-4 focus:ring-emerald-50" /></label>
+      <label class="text-sm font-semibold text-slate-700">Tema tampilan<select name="theme" class="mt-2 w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-slate-900 focus:border-emerald-500 focus:outline-none focus:ring-4 focus:ring-emerald-50"><option value="light">Light</option><option value="calm">Calm</option></select></label>
+    </div>
+    <div class="mt-6 flex flex-col-reverse gap-3 sm:flex-row sm:justify-end">
+      <button type="button" class="rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50" onclick="resetSettings()">Reset Pengaturan</button>
+      <button type="submit" class="rounded-xl bg-emerald-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-emerald-700">Simpan Pengaturan</button>
+    </div>
+  </form>
+</section>
